@@ -32,3 +32,9 @@ The `file` command print the format of a file.
 
 The `find` command finds a file in a directory.
 
+## How to work with Github on CLI
+
+Where I learn [Github command](https://try.github.io/levels/1/challenges/1)
+
+
+
