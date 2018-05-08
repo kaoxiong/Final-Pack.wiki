@@ -18,6 +18,8 @@ The full command of `dd` is ` dd if=/dev/zero of=new_file bs=1024 count=1`:
 The command `mknod` creates one device.You must know the device name as well as its major and minor
 numbers: ` mknod /dev/sda1 b 8 2`
 
+The command `lsscsi` list the SCSI devices on your system. I mainly uses the `-g` option with it to show generic devices.
+
 ## How to partition
 
 [Website I used](http://tldp.org/HOWTO/Partition/devices.html)
